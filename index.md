@@ -18,3 +18,9 @@ Initialized empty Git repository in /Users/skills/Projects/recipe-repository/.gi
 var myVar = "Hello, world!";
 ```
 #commit : Add code blocks
+
+- [x] List syntax is required
+- [x] This item is complete
+- [ ] This item is not complete
+
+# commit : Add task list
